@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
         
         <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-center sm:text-left">
-          <span className="font-semibold text-slate-200">Muhammad Junaid Warraich</span>
+          <span className="font-semibold text-slate-200">Muhammad Junaid</span>
           <span className="hidden sm:inline text-slate-600">&bull;</span>
           <span>BS Computer Science + LLB</span>
           <span className="hidden sm:inline text-slate-600">&bull;</span>

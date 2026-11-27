@@ -38,7 +38,7 @@ export default function Hero() {
 
             {/* Short Human Intro */}
             <p className="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
-              I’m <strong className="text-white font-semibold">Muhammad Junaid Warraich</strong>, an experienced <strong className="text-emerald-400 font-semibold">Full-Stack Software Engineer</strong>. I specialize in building high-performance REST APIs, scalable distributed microservices, and modern reactive frontends using <span className="text-blue-400 font-medium">Python (FastAPI, Flask)</span>, <span className="text-cyan-400 font-medium">React 18</span>, and relational <span className="text-indigo-300 font-medium">PostgreSQL</span>—transforming complex product requirements into robust, production-grade systems.
+              I’m <strong className="text-white font-semibold">Muhammad Junaid</strong>, an experienced <strong className="text-emerald-400 font-semibold">Full-Stack Software Engineer</strong>. I specialize in building high-performance REST APIs, scalable distributed microservices, and modern reactive frontends using <span className="text-blue-400 font-medium">Python (FastAPI, Flask)</span>, <span className="text-cyan-400 font-medium">React 18</span>, and relational <span className="text-indigo-300 font-medium">PostgreSQL</span>—transforming complex product requirements into robust, production-grade systems.
             </p>
 
             {/* Core Competencies Chips */}
@@ -98,7 +98,7 @@ export default function Hero() {
                 className="px-4 py-3.5 rounded-xl bg-white/[0.02] hover:bg-white/[0.06] text-slate-300 hover:text-white font-medium text-sm border border-white/[0.08] transition-all flex items-center gap-2"
               >
                 <FileText className="w-4 h-4 text-blue-400" />
-                <span>ATS Resume</span>
+                <span>View Resume</span>
               </a>
             </div>
 
@@ -116,7 +116,7 @@ export default function Hero() {
                 <div className="bg-[#0b0f24] rounded-[22px] overflow-hidden aspect-[4/5] flex items-end justify-center relative">
                   <img
                     src="/profile.jpg"
-                    alt="Muhammad Junaid Warraich"
+                    alt="Muhammad Junaid"
                     className="w-full h-full object-cover object-top transition duration-500 group-hover:scale-105"
                   />
                   
@@ -130,7 +130,7 @@ export default function Hero() {
                     className="absolute bottom-3 inset-x-3 bg-black/75 hover:bg-black/90 backdrop-blur-md border border-white/10 hover:border-emerald-500/50 rounded-xl p-2.5 text-center transition-all cursor-pointer group/pill"
                     title="Click to view contact info"
                   >
-                    <p className="text-xs font-semibold text-white">Muhammad Junaid Warraich</p>
+                    <p className="text-xs font-semibold text-white">Muhammad Junaid</p>
                     <p className="text-[10px] text-emerald-400 font-mono flex items-center justify-center gap-1">
                       <span>Full-Stack Software Engineer</span>
                       <span className="text-slate-400 group-hover/pill:text-emerald-300 transition-colors">&bull; Contact Info</span>

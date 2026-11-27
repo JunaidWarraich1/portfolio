@@ -25,6 +25,31 @@ export const projects = [
     githubUrl: "https://github.com/JunaidWarraich1/workflow-pro"
   },
   {
+    id: "flowforge",
+    title: "FlowForge",
+    tagline: "Distributed Visual Workflow Automation & DAG Execution Engine",
+    category: "Full-Stack SaaS",
+    featured: true,
+    statusBadge: "DAG & WebSocket Engine",
+    badgeColor: "cyan",
+    summary: "Event-driven visual workflow orchestration platform engineered for distributed pipeline execution, real-time node-level WebSocket telemetry streaming, and deterministic data transformations.",
+    architecture: [
+      "DAG Compiler & Traversal: Depth-First Search cycle detection and Kahn's topological sort guarantee deterministic execution ordering across 7 custom node types.",
+      "Real-Time Telemetry: Bi-directional WebSocket ConnectionManager isolates broadcast rooms per execution ID for live millisecond status streaming.",
+      "Production Isolation: Async SQLAlchemy 2.0, terminal state immutability, Monaco code editor integration, Docker multi-stage builds, and 30 passing Pytest suites."
+    ],
+    metrics: [
+      { label: "Graph Engine", value: "DFS + Kahn's TopoSort" },
+      { label: "Live Telemetry", value: "Async WebSockets" },
+      { label: "Automated Tests", value: "30 / 30 Passing" },
+      { label: "CI / Containers", value: "Docker + GitHub CI" }
+    ],
+    techStack: ["FastAPI", "React 18", "TypeScript", "React Flow", "PostgreSQL 16", "WebSockets", "Docker"],
+    liveUrl: null,
+    apiDocsUrl: null,
+    githubUrl: "https://github.com/JunaidWarraich1/flowforge"
+  },
+  {
     id: "wallet-system",
     title: "Fintech Wallet System",
     tagline: "Double-Entry Ledger & High-Concurrency Transaction Engine",

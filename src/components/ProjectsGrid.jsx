@@ -21,7 +21,7 @@ export default function ProjectsGrid() {
           <div className="space-y-3 max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-xs font-mono text-emerald-400">
               <Layers className="w-3.5 h-3.5" />
-              <span>CORE ARSENAL &bull; 5 SYSTEMS</span>
+              <span>CORE ARSENAL &bull; 6 SYSTEMS</span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
               Featured Production Architectures
